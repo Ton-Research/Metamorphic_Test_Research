@@ -1,5 +1,7 @@
 # 蜕变测试工具调研
 
+[English](../Open_Source_Metamorphic_Testing_Tools_and_Frameworks.md) | **简体中文**
+
 > 2026-12-25 核对。依据项目仓库、配置文件和论文整理，未在本地安装或复现实验。
 
 蜕变测试（Metamorphic Testing，MT）通过多次执行之间应满足的关系来发现异常。这种关系称为**蜕变关系（Metamorphic Relation，MR）**。例如，打乱整数列表的顺序后再升序排序，两次排序结果应当相同。
